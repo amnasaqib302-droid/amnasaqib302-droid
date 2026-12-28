@@ -1,84 +1,81 @@
-<!-- ✦ AMNA KHAN | PROFILE README ✦ -->
+<!-- PLAYER 01 // AMNA KHAN -->
 
-<p align="center"><img src="assets/galaxy-header.svg" alt="Amna Khan — AI and Machine Learning learner" width="100%" /></p>
-
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1100&color=67E8F9&center=true&vCenter=true&width=680&lines=Exploring+Artificial+Intelligence;Learning+Python+and+Machine+Learning;Turning+curiosity+into+projects" alt="A short introduction" /></p>
+<p align="center"><img src="assets/game-dev-header.svg" alt="Amna Khan — Python Developer and Game Development Enthusiast" width="100%" /></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%26%20ML-8b5cf6?style=for-the-badge" alt="AI and ML" />
-  <img src="https://img.shields.io/badge/LEARNING-PYTHON-0891b2?style=for-the-badge" alt="Python learning" />
-  <img src="https://img.shields.io/badge/MINDSET-CURIOUS-e879f9?style=for-the-badge" alt="Curious mindset" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=67E8F9&center=true&vCenter=true&width=700&lines=Python+Developer;Creating+Ideas+One+Line+at+a+Time;Exploring+Game+Development;Code.+Create.+Play." alt="Python developer intro" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/PLAYER-01-22d3ee?style=for-the-badge&labelColor=090b22" alt="Player 01" />
+  <img src="https://img.shields.io/badge/CLASS-PYTHON%20DEVELOPER-a78bfa?style=for-the-badge&labelColor=090b22" alt="Python developer" />
+  <img src="https://img.shields.io/badge/MODE-GAME%20DEV-f472b6?style=for-the-badge&labelColor=090b22" alt="Game development" />
 </p>
 
 ---
 
-### 01 / SYSTEM.IDENTITY
+### 🎮 01 / PLAYER PROFILE
 
-```yaml
-name: Amna Khan
-role: AI & Machine Learning learner
-interests:
-  - Python
-  - Machine Learning
-  - Natural Language Processing
-  - Generative AI
+```python
+player = {
+    "name": "Amna Khan",
+    "role": "Python Developer",
+    "interests": ["Game Development", "Creative Coding"],
+    "currently_exploring": ["Python Projects", "Game Design"],
+    "motto": "Code. Create. Play."
+}
 ```
 
-I'm learning how intelligent systems work and building my skills through practical experiments, notebooks, and beginner-friendly projects. I believe in learning step by step, asking questions, and making something useful with every new concept.
+I enjoy writing Python, solving problems, and bringing creative ideas to life. I'm especially interested in game development and building fun, interactive experiences.
 
 <p align="center"><img src="assets/nebula-divider.svg" width="100%" alt="" /></p>
 
-### 02 / TECH.STACK
+### 🕹️ 02 / DEVELOPER LOADOUT
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode" alt="Python, Git, GitHub and VS Code" />
 </p>
 <p align="center">
-  <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=white" alt="Google Colab" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn" />
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/GAME%20DEVELOPMENT-8B5CF6?style=flat-square&logo=unity&logoColor=white" alt="Game development" />
+  <img src="https://img.shields.io/badge/IDE-VS%20CODE-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" alt="Visual Studio Code" />
+  <img src="https://img.shields.io/badge/VERSION%20CONTROL-GIT-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
 </p>
 
 <p align="center"><img src="assets/nebula-divider.svg" width="100%" alt="" /></p>
 
-### 03 / LEARNING.LAB
+### 🚀 03 / CURRENT QUESTS
 
-| FIELD | CURRENT FOCUS |
+| QUEST | STATUS |
 |:--|:--|
-| PYTHON | Programming fundamentals & problem solving |
-| MACHINE LEARNING | Regression, classification & evaluation |
-| NLP | Transformers and text-processing pipelines |
-| GENERATIVE AI | Exploring models and practical applications |
+| Python development | Building and practising |
+| Game development | Exploring mechanics and design |
+| Creative coding | Turning ideas into projects |
+| Git & GitHub | Managing code and repositories |
 
 <p align="center"><img src="assets/nebula-divider.svg" width="100%" alt="" /></p>
 
-### 04 / PROJECT.ARCHIVE
+### 🧩 04 / PROJECT ZONE
 
-**01 — Student Exam Score Prediction**  
-A regression practice project using study-related features to estimate exam scores.
+**MY DREAM TOWN**  
+An open-world life-simulation game concept. Exploring ideas for an interactive town, characters, and playable activities.
 
-**02 — Diabetes Prediction**  
-A classification learning exercise using a dataset and a machine-learning workflow.
-
-**03 — Hugging Face NLP Pipelines**  
-Hands-on practice with named entity recognition, sentiment analysis, summarization, and text generation.
+**PYTHON PRACTICE**  
+Small coding exercises and experiments to strengthen Python skills.
 
 <p align="center"><img src="assets/nebula-divider.svg" width="100%" alt="" /></p>
 
-### 05 / NEXT.TRANSMISSION
+### 🏆 05 / PLAYER STATS
 
-```bash
-$ learn --every-day
-$ build --small-projects
-$ explore --new-ideas
-
-[STATUS] Curious
-[MODE]   Learning by doing
-[GOAL]   Keep growing. Keep creating.
+```text
+PLAYER      : AMNA
+MAIN CLASS  : PYTHON DEVELOPER
+FAVOURITE MODE : BUILDING & CREATING
+CURRENT LEVEL : ALWAYS LEARNING
+NEXT MISSION  : MAKE AN AWESOME GAME
 ```
 
 <p align="center">
-  <i>Small steps. Big possibilities.</i><br/>
-  <sub>Thanks for stopping by my GitHub profile ✦</sub>
+  <b>▶ INSERT COIN · START CREATING</b><br/>
+  <i>Every great game starts with one idea.</i>
 </p>
