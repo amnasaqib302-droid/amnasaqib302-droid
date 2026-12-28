@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#100b2e"/><stop offset=".55" stop-color="#25104b"/><stop offset="1" stop-color="#071b35"/></linearGradient>
+ <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8b5cf6"/><stop offset=".5" stop-color="#22d3ee"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="320" rx="24" fill="url(#bg)"/>
+<circle cx="990" cy="80" r="100" fill="#7c3aed" opacity=".2" filter="url(#blur)"/>
+<circle cx="180" cy="270" r="110" fill="#0891b2" opacity=".16" filter="url(#blur)"/>
+<g fill="#fff" opacity=".8"><circle cx="90" cy="70" r="2"/><circle cx="270" cy="45" r="1.5"/><circle cx="430" cy="260" r="2"/><circle cx="740" cy="65" r="1.5"/><circle cx="1080" cy="230" r="2"/><circle cx="1130" cy="110" r="1.5"/><circle cx="650" cy="210" r="1.5"/></g>
+<path d="M0 250 Q260 180 480 245 T900 220 T1200 245" fill="none" stroke="url(#glow)" stroke-width="2" opacity=".55"/>
+<text x="70" y="125" fill="#a5f3fc" font-family="monospace" font-size="18" letter-spacing="5">HELLO, WORLD — I'M</text>
+<text x="66" y="195" fill="#fff" font-family="Arial,sans-serif" font-size="64" font-weight="700">AMNA KHAN</text>
+<text x="72" y="238" fill="#d8b4fe" font-family="monospace" font-size="20">AI / ML LEARNER  ·  PYTHON EXPLORER</text>
+<rect x="72" y="265" width="210" height="4" rx="2" fill="url(#glow)"/>
+</svg>
